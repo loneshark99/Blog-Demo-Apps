@@ -17,6 +17,12 @@ each blog post. All examples are C# — no Python variants.
 | 9 | Observability | _coming_ | _coming_ |
 | 10 | MCP and A2A | _coming_ | _coming_ |
 
+Standalone examples (outside the day numbering):
+
+- [`human-approval-checkpointing/`](human-approval-checkpointing/) — human-in-the-loop
+  approval + checkpoint pause/persist/resume across process restarts (Guide Part 3
+  material; no API key needed).
+
 ## Prerequisites
 
 - .NET SDK 8 or later
