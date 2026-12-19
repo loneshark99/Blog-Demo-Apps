@@ -1,0 +1,30 @@
+# Microsoft Agent Framework Patterns — Working Examples
+
+Runnable C#/.NET examples for the 10-day Microsoft Agent Framework patterns series on
+[Technical Babbling](https://loneshark99.github.io/). One folder per day, published alongside
+each blog post. All examples are C# — no Python variants.
+
+| Day | Pattern | Blog post | Example |
+|-----|---------|-----------|---------|
+| 1 | Single Agent vs Workflow | [Day 1 post](https://loneshark99.github.io/ai/system-design/2026/12/19/Microsoft-Agent-Framework-Patterns-Day-1-Single-Agent-Vs-Workflow.html) | [`day-01-single-agent-vs-workflow/`](day-01-single-agent-vs-workflow/) |
+| 2 | Orchestration Patterns | _coming_ | _coming_ |
+| 3 | Tools as a Contract | _coming_ | _coming_ |
+| 4 | Middleware Pipeline | _coming_ | _coming_ |
+| 5 | Thread and Context Providers | _coming_ | _coming_ |
+| 6 | Human-in-the-Loop Checkpointing | _coming_ | _coming_ |
+| 7 | Structured Output | _coming_ | _coming_ |
+| 8 | Evaluation Gates | _coming_ | _coming_ |
+| 9 | Observability | _coming_ | _coming_ |
+| 10 | MCP and A2A | _coming_ | _coming_ |
+
+## Prerequisites
+
+- .NET SDK 8 or later
+- An OpenAI API key (or an OpenAI-compatible endpoint)
+
+Each day's folder has its own README with setup, run instructions, and expected output.
+
+## Conventions
+
+- Packages are pinned (`Microsoft.Agents.AI.*` 1.29.0) so examples reproduce; upgrade deliberately.
+- Keys come from environment variables only — never commit a key.
