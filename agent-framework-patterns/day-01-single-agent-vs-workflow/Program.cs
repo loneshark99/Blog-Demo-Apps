@@ -51,8 +51,14 @@ AIAgent triageAgent = chatClient.AsAIAgent(
     name: "triage",
     tools: [AIFunctionFactory.Create(LookupRunbook)]);
 
+// A session carries conversation state across turns. Current API (1.29.0):
+// AgentSession + CreateSessionAsync (preview builds called this AgentThread).
+// Persist it with agent.SerializeSessionAsync(session) and restore with
+// agent.DeserializeSessionAsync(json) to resume on another process/server.
+AgentSession session = await triageAgent.CreateSessionAsync();
+
 Console.WriteLine("=== Single agent ===");
-Console.WriteLine(await triageAgent.RunAsync(ticket));
+Console.WriteLine(await triageAgent.RunAsync(ticket, session));
 
 // ---------- Part B: sequential workflow (extractor -> reviewer) ----------
 // Requirement change: every triage must get a skeptical second pass that checks

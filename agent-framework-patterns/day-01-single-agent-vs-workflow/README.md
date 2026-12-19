@@ -24,7 +24,10 @@ export OPENAI_MODEL="gpt-4o-mini"       # optional; this is the default
 Windows PowerShell: `$env:OPENAI_API_KEY="sk-..."`
 
 Packages are pinned in the `.csproj`: `Microsoft.Agents.AI.OpenAI` and
-`Microsoft.Agents.AI.Workflows`, both 1.29.0.
+`Microsoft.Agents.AI.Workflows`, both 1.29.0. APIs verified against 1.29.0:
+`AsAIAgent(...)` (not the preview-era `CreateAIAgent`), `AgentSession` via
+`await agent.CreateSessionAsync()` (not `AgentThread`/`GetNewThread()`),
+`AgentWorkflowBuilder.BuildSequential(name, agents)`, `workflow.AsAIAgent(...)`.
 
 > Azure OpenAI instead? Build an `AzureOpenAIClient` with your endpoint and credential,
 > call `GetChatClient(deploymentName)`, and the `AsAIAgent(...)` calls stay the same shape.
