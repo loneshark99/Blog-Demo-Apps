@@ -1,0 +1,26 @@
+# Apache Paimon — Working Examples
+
+Runnable Flink SQL examples for the 10-day Apache Paimon series on
+[Technical Babbling](https://loneshark99.github.io/). One folder per day, published alongside
+each blog post.
+
+Paimon is Java / Flink / Spark (plus PyPaimon). There is **no official C#/.NET client**, so
+these examples are Flink SQL — no invented NuGet packages.
+
+Verified against Apache Paimon **2.1.1** (docs 2.1, checked 2026-12-19):
+<https://paimon.apache.org/docs/2.1/flink/quick-start/>
+
+| Day | Topic | Blog post | Example |
+|-----|-------|-----------|---------|
+| 1 | Why Paimon exists | [Day 1 post](https://loneshark99.github.io/flink/system-design/2026/12/19/Apache-Paimon-Day-1-Why-Paimon-Exists.html) | [`day-01-why-paimon-exists/`](day-01-why-paimon-exists/) |
+| 2 | How data is stored | _coming_ | _coming_ |
+| 3 | Primary-key tables and merge engines | _coming_ | _coming_ |
+| 4 | Changelog | _coming_ | _coming_ |
+| 5 | Snapshots, manifests, schema evolution | _coming_ | _coming_ |
+| 6 | Joins | _coming_ | _coming_ |
+| 7 | Compaction deep dive | _coming_ | _coming_ |
+| 8 | Catalogs and storage | _coming_ | _coming_ |
+| 9 | Paimon vs Kafka vs RocksDB vs Iceberg | _coming_ | _coming_ |
+| 10 | Interview capstone | _coming_ | _coming_ |
+
+Each day's folder has its own README with setup, run instructions, expected output, and practice.
