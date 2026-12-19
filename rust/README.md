@@ -1,0 +1,22 @@
+# Rust — Working Examples
+
+Runnable Rust examples for the 10-day Rust series on [Technical Babbling](https://loneshark99.github.io/).
+**Complete-beginner pace**: starts at `cargo new` and `println!`, defines every term,
+connects each idea to the C#/Java equivalent, ownership/borrowing only after the basics.
+
+Verified 2026-12-19: current stable Rust **1.100.1**, 2024 edition.
+
+| Day | Topic | Blog post | Example |
+|-----|-------|-----------|---------|
+| 1 | Getting started: cargo, println!, variables | [Day 1 post](https://loneshark99.github.io/rust/systems/2026/12/19/Rust-Day-1-Getting-Started.html) | [`day-01-getting-started/`](day-01-getting-started/) |
+| 2 | Functions, expressions, control flow | _coming_ | _coming_ |
+| 3 | Ownership and move (gentle) | _coming_ | _coming_ |
+| 4 | Borrowing and references | _coming_ | _coming_ |
+| 5 | Structs and impl methods | _coming_ | _coming_ |
+| 6 | Enums, Option, pattern matching | _coming_ | _coming_ |
+| 7 | Result and error handling | _coming_ | _coming_ |
+| 8 | Vec, HashMap, iterators | _coming_ | _coming_ |
+| 9 | Traits and generics intro | _coming_ | _coming_ |
+| 10 | Lifetimes (gentle) + Box, mini capstone | _coming_ | _coming_ |
+
+Each day's folder has its own README with run commands, expected output, and small-modification practice.
