@@ -8,7 +8,7 @@ each blog post. All examples are C# — no Python variants.
 |-----|---------|-----------|---------|
 | 1 | Single Agent vs Workflow | [Day 1 post](https://loneshark99.github.io/ai/system-design/2026/12/19/Microsoft-Agent-Framework-Patterns-Day-1-Single-Agent-Vs-Workflow.html) | [`day-01-single-agent-vs-workflow/`](day-01-single-agent-vs-workflow/) |
 | 2 | Orchestration Patterns | [Day 2 post](https://loneshark99.github.io/ai/system-design/2026/12/19/Microsoft-Agent-Framework-Patterns-Day-2-Orchestration-Patterns.html) | [`day-02-orchestration-patterns/`](day-02-orchestration-patterns/) |
-| 3 | Tools as a Contract | _coming_ | _coming_ |
+| 3 | Tools as a Contract | [Day 3 post](https://loneshark99.github.io/ai/system-design/2026/12/19/Microsoft-Agent-Framework-Patterns-Day-3-Tools-As-A-Contract.html) | [`day-03-tools-as-a-contract/`](day-03-tools-as-a-contract/) |
 | 4 | Middleware Pipeline | _coming_ | _coming_ |
 | 5 | Session and Context Providers | _coming_ | _coming_ |
 | 6 | Human-in-the-Loop Checkpointing | _coming_ | _coming_ |
