@@ -13,7 +13,7 @@ Verified against Apache Paimon **2.1.1** (docs 2.1, checked 2026-12-19):
 | Day | Topic | Blog post | Example |
 |-----|-------|-----------|---------|
 | 1 | Why Paimon exists | [Day 1 post](https://loneshark99.github.io/flink/system-design/2026/12/19/Apache-Paimon-Day-1-Why-Paimon-Exists.html) | [`day-01-why-paimon-exists/`](day-01-why-paimon-exists/) |
-| 2 | How data is stored | _coming_ | _coming_ |
+| 2 | How data is stored | [Day 2 post](https://loneshark99.github.io/flink/system-design/2026/12/20/Apache-Paimon-Day-2-How-Data-Is-Stored.html) | [`day-02-how-data-is-stored/`](day-02-how-data-is-stored/) |
 | 3 | Primary-key tables and merge engines | _coming_ | _coming_ |
 | 4 | Changelog | _coming_ | _coming_ |
 | 5 | Snapshots, manifests, schema evolution | _coming_ | _coming_ |
