@@ -4,13 +4,13 @@ Runnable Rust examples for the 10-day Rust series on [Technical Babbling](https:
 **Complete-beginner pace**: starts at `cargo new` and `println!`, defines every term,
 connects each idea to the C#/Java equivalent, ownership/borrowing only after the basics.
 
-Verified 2026-12-20: current stable Rust **1.100.1**, 2024 edition.
+Verified 2026-12-21: current stable Rust **1.100.1**, 2024 edition.
 
 | Day | Topic | Blog post | Example |
 |-----|-------|-----------|---------|
 | 1 | Getting started: cargo, println!, variables | [Day 1 post](https://loneshark99.github.io/rust/systems/2026/12/19/Rust-Day-1-Getting-Started.html) | [`day-01-getting-started/`](day-01-getting-started/) |
 | 2 | Functions, expressions, control flow | [Day 2 post](https://loneshark99.github.io/rust/systems/2026/12/20/Rust-Day-2-Functions-Expressions-And-Control-Flow.html) | [`day-02-functions-expressions-control-flow/`](day-02-functions-expressions-control-flow/) |
-| 3 | Ownership and move (gentle) | _coming_ | _coming_ |
+| 3 | Ownership and move (gentle) | _publishing today_ | [`day-03-ownership-and-move/`](day-03-ownership-and-move/) |
 | 4 | Borrowing and references | _coming_ | _coming_ |
 | 5 | Structs and impl methods | _coming_ | _coming_ |
 | 6 | Enums, Option, pattern matching | _coming_ | _coming_ |
