@@ -10,7 +10,7 @@ each blog post. All examples are C# — no Python variants.
 | 2 | Orchestration Patterns | [Day 2 post](https://loneshark99.github.io/ai/system-design/2026/12/19/Microsoft-Agent-Framework-Patterns-Day-2-Orchestration-Patterns.html) | [`day-02-orchestration-patterns/`](day-02-orchestration-patterns/) |
 | 3 | Tools as a Contract | [Day 3 post](https://loneshark99.github.io/ai/system-design/2026/12/19/Microsoft-Agent-Framework-Patterns-Day-3-Tools-As-A-Contract.html) | [`day-03-tools-as-a-contract/`](day-03-tools-as-a-contract/) |
 | 4 | Middleware Pipeline | [Day 4 post](https://loneshark99.github.io/ai/system-design/2026/12/20/Microsoft-Agent-Framework-Patterns-Day-4-Middleware-Pipeline.html) | [`day-04-middleware-pipeline/`](day-04-middleware-pipeline/) |
-| 5 | Session and Context Providers | _coming_ | _coming_ |
+| 5 | Session and Context Providers | _publishing today_ | [`day-05-session-and-context-providers/`](day-05-session-and-context-providers/) |
 | 6 | Human-in-the-Loop Checkpointing | _coming_ | _coming_ |
 | 7 | Structured Output | _coming_ | _coming_ |
 | 8 | Evaluation Gates | _coming_ | _coming_ |
