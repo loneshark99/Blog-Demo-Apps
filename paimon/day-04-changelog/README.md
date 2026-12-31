@@ -1,6 +1,6 @@
 # Day 4 — Changelog
 
-Blog post: _link added after the Day 4 post is verified live._
+Blog post: <https://loneshark99.github.io/flink/system-design/2026/12/31/Apache-Paimon-Day-4-Changelog.html>
 
 Same order `1001` from Days 1–3 (`CREATED -> PAID -> SHIPPED`), written
 as plain upserts into a primary-key table with

@@ -15,7 +15,7 @@ Verified against Apache Paimon **2.1.1** (docs 2.1 + master, checked 2026-12-31)
 | 1 | Why Paimon exists | [Day 1 post](https://loneshark99.github.io/flink/system-design/2026/12/19/Apache-Paimon-Day-1-Why-Paimon-Exists.html) | [`day-01-why-paimon-exists/`](day-01-why-paimon-exists/) |
 | 2 | How data is stored | [Day 2 post](https://loneshark99.github.io/flink/system-design/2026/12/20/Apache-Paimon-Day-2-How-Data-Is-Stored.html) | [`day-02-how-data-is-stored/`](day-02-how-data-is-stored/) |
 | 3 | Primary-key tables and merge engines | [Day 3 post](https://loneshark99.github.io/flink/system-design/2026/12/30/Apache-Paimon-Day-3-Merge-Engines.html) | [`day-03-merge-engines/`](day-03-merge-engines/) |
-| 4 | Changelog | _coming_ | [`day-04-changelog/`](day-04-changelog/) |
+| 4 | Changelog | [Day 4 post](https://loneshark99.github.io/flink/system-design/2026/12/31/Apache-Paimon-Day-4-Changelog.html) | [`day-04-changelog/`](day-04-changelog/) |
 | 5 | Snapshots, manifests, schema evolution | _coming_ | _coming_ |
 | 6 | Joins | _coming_ | _coming_ |
 | 7 | Compaction deep dive | _coming_ | _coming_ |
