@@ -9,7 +9,7 @@ Verified 2026-12-24: C23 (ISO/IEC 9899:2024) is the current standard; compile wi
 | Day | Topic | Blog post | Example |
 |-----|-------|-----------|---------|
 | 1 | Pointers and the memory model | [Day 1 post](https://loneshark99.github.io/c/systems/2026/12/19/C-Day-1-Pointers-And-The-Memory-Model.html) | [`day-01-pointers-memory-model/`](day-01-pointers-memory-model/) |
-| 2 | malloc/free and manual ownership | _publishing today_ | [`day-02-malloc-free-ownership/`](day-02-malloc-free-ownership/) |
+| 2 | malloc/free and manual ownership | [Day 2 post](https://loneshark99.github.io/c/systems/2026/12/30/C-Day-2-Malloc-Free-And-Manual-Ownership.html) | [`day-02-malloc-free-ownership/`](day-02-malloc-free-ownership/) |
 | 3 | Structs, arrays, strings as char* | _coming_ | _coming_ |
 | 4 | Linked list with raw pointers | _coming_ | _coming_ |
 | 5 | File I/O and file descriptors | _coming_ | _coming_ |
