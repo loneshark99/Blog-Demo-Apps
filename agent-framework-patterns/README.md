@@ -11,7 +11,7 @@ each blog post. All examples are C# — no Python variants.
 | 3 | Tools as a Contract | [Day 3 post](https://loneshark99.github.io/ai/system-design/2026/12/19/Microsoft-Agent-Framework-Patterns-Day-3-Tools-As-A-Contract.html) | [`day-03-tools-as-a-contract/`](day-03-tools-as-a-contract/) |
 | 4 | Middleware Pipeline | [Day 4 post](https://loneshark99.github.io/ai/system-design/2026/12/20/Microsoft-Agent-Framework-Patterns-Day-4-Middleware-Pipeline.html) | [`day-04-middleware-pipeline/`](day-04-middleware-pipeline/) |
 | 5 | Session and Context Providers | [Day 5 post](https://loneshark99.github.io/ai/system-design/2026/12/30/Microsoft-Agent-Framework-Patterns-Day-5-Session-And-Context-Providers.html) | [`day-05-session-and-context-providers/`](day-05-session-and-context-providers/) |
-| 6 | Human-in-the-Loop Checkpointing | _coming_ | _coming_ |
+| 6 | Human-in-the-Loop Checkpointing | _publishing_ | [`day-06-human-in-the-loop-checkpointing/`](day-06-human-in-the-loop-checkpointing/) |
 | 7 | Structured Output | _coming_ | _coming_ |
 | 8 | Evaluation Gates | _coming_ | _coming_ |
 | 9 | Observability | _coming_ | _coming_ |

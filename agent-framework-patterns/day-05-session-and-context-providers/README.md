@@ -1,6 +1,6 @@
 # Day 5 — Session and Context Providers
 
-Blog post: [Microsoft Agent Framework Patterns, Day 5: Session and Context Providers](https://loneshark99.github.io/ai/system-design/2026/12/21/Microsoft-Agent-Framework-Patterns-Day-5-Session-And-Context-Providers.html)
+Blog post: [Microsoft Agent Framework Patterns, Day 5: Session and Context Providers](https://loneshark99.github.io/ai/system-design/2026/12/30/Microsoft-Agent-Framework-Patterns-Day-5-Session-And-Context-Providers.html)
 
 The agent is stateless; the `AgentSession` holds everything a conversation
 accumulates. Two providers plug into it:
