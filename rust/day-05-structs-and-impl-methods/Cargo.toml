@@ -1,0 +1,7 @@
+[package]
+name = "day-05-structs-and-impl-methods"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.85"
+
+[dependencies]
