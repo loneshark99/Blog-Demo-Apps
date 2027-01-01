@@ -12,7 +12,7 @@ each blog post. All examples are C# — no Python variants.
 | 4 | Middleware Pipeline | [Day 4 post](https://loneshark99.github.io/ai/system-design/2026/12/20/Microsoft-Agent-Framework-Patterns-Day-4-Middleware-Pipeline.html) | [`day-04-middleware-pipeline/`](day-04-middleware-pipeline/) |
 | 5 | Session and Context Providers | [Day 5 post](https://loneshark99.github.io/ai/system-design/2026/12/30/Microsoft-Agent-Framework-Patterns-Day-5-Session-And-Context-Providers.html) | [`day-05-session-and-context-providers/`](day-05-session-and-context-providers/) |
 | 6 | Human-in-the-Loop Checkpointing | [Day 6 post](https://loneshark99.github.io/ai/system-design/2026/12/31/Microsoft-Agent-Framework-Patterns-Day-6-Human-In-The-Loop-Checkpointing.html) | [`day-06-human-in-the-loop-checkpointing/`](day-06-human-in-the-loop-checkpointing/) |
-| 7 | Structured Output | _publishing_ | [`day-07-structured-output/`](day-07-structured-output/) |
+| 7 | Structured Output | [Day 7 post](https://loneshark99.github.io/ai/system-design/2027/01/01/Microsoft-Agent-Framework-Patterns-Day-7-Structured-Output.html) | [`day-07-structured-output/`](day-07-structured-output/) |
 | 8 | Evaluation Gates | _coming_ | _coming_ |
 | 9 | Observability | _coming_ | _coming_ |
 | 10 | MCP and A2A | _coming_ | _coming_ |
